@@ -27,16 +27,20 @@ string Record::getRecordDate() const
 {
 	char buffer[20];
 	struct tm timeinfo;
+#ifdef _WIN32
 	localtime_s(&timeinfo, &recordDate);
+#else
+	localtime_r(&recordDate, &timeinfo);
+#endif
 	strftime(buffer, sizeof(buffer), "%Y-%m-%d %H:%M:%S", &timeinfo);
 	return string(buffer);
 }
 
-void Record::display()
+void Record::display() const
 {
-	cout << "¿ï½Ò§Ç¸¹" << getRecordId() << endl;
-	cout << "¾Ç¸¹" << getStudentId() << endl;
-	cout << "½Òµ{¥N½X" << getCourseId() << endl;
-	cout << "¿ï½Ò¤é´Á" << getRecordDate() << endl;
+	cout << "é¸èª²åºè™Ÿ: " << getRecordId() << endl;
+	cout << "å­¸è™Ÿ: " << getStudentId() << endl;
+	cout << "èª²ç¨‹ä»£ç¢¼: " << getCourseId() << endl;
+	cout << "é¸èª²æ—¥æœŸ: " << getRecordDate() << endl;
 	cout << "----------------" << endl;
 }

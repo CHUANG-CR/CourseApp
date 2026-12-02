@@ -1,0 +1,13 @@
+# Build outputs
+build/
+/CourseApp
+*.o
+*.obj
+*.exe
+*.out
+
+# IDE / Editor
+.vs/
+.vscode/
+*.user
+*.suo

@@ -7,7 +7,7 @@ class Record
 {
 private:
 	static int nextId;
-	int recordId; //ÀRºAÅÜ¼Æ¡A¥Î©ó¬ö¿ı¿ï½Òªº¬y¤ô¸¹
+	int recordId; //éœæ…‹è®Šæ•¸ï¼Œç”¨æ–¼ç´€éŒ„é¸èª²çš„æµæ°´è™Ÿ
 	string studentId;
 	string courseId;
 	time_t recordDate;
@@ -19,5 +19,5 @@ public:
 	string getCourseId() const;
 	string getRecordDate() const;
 
-	void display();
+	void display() const;
 };

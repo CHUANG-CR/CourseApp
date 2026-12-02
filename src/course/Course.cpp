@@ -42,7 +42,7 @@ void Course::setCourseDescription(const string& courseDescription)
 
 void Course::display() const
 {
-	cout << "½Òµ{¥N½X: " << courseId << endl;
-	cout << "½Òµ{¦WºÙ: " << courseName << endl;
-	cout << "½Òµ{¤º®e: " << courseDescription << endl;
+	cout << "èª²ç¨‹ä»£ç¢¼: " << courseId << endl;
+	cout << "èª²ç¨‹åç¨±: " << courseName << endl;
+	cout << "èª²ç¨‹å…§å®¹: " << courseDescription << endl;
 }

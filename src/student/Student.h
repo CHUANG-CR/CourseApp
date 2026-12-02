@@ -1,6 +1,6 @@
-﻿#pragma once
-#include "Person.h"
-#include "Utility.h"
+#pragma once
+#include "../person/Person.h"
+#include "../utils/Utility.h"
 
 class Student : public Person
 {
