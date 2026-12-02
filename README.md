@@ -30,21 +30,6 @@
 * `Utility.h` / `Utility.cpp`：工具類別（包含列舉型別如 `Department`, `ClassName` 的字串轉換功能）。
 * `2024CourseApp.h`：主程式相關函式的前置宣告檔。
 
-## 🚀 如何編譯與執行 (How to Run)
-
-如果您使用 GCC 編譯器，可以透過命令列進行編譯：
-
-```bash
-# 編譯所有 cpp 檔案
-g++ -std=c++11 *.cpp -o CourseApp
-
-# 執行編譯後的程式
-./CourseApp
-
-```
-
-*(註：若您使用的是 Visual Studio，請將所有 `.h` 與 `.cpp` 檔案加入至同一個專案中，並直接點擊「本機 Windows 偵錯工具」即可執行。)*
-
 ## 📋 系統選單說明 (Menu Options)
 
 執行程式後，您將看到以下主選單。請輸入對應的數字並按下 Enter 來進行操作：
